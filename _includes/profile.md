@@ -1,4 +1,4 @@
-Full-Time Faculty Member (Teaching and Research)   
+Full-Time Academic (Teaching and Research)   
 Universidad Autónoma de la Ciudad de México   
 Colegio de Ciencia y Tecnología   
 Academia de Informática
