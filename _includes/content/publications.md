@@ -1,5 +1,4 @@
 ## Publications
-- [Google Scholar Profile](https://scholar.google.com/citations?user=keMLbZkAAAAJ)
 
 **2026**
 - M. Soto Romero, K. Ramírez Pulido, and A. C. Cervantes Arrioja, [*Toward a Situated Evaluation of Gender Bias in Technical Authority Attributions by Generative AI in Education*](https://riviste.unimi.it/index.php/thereasoner/article/view/32374), *The Reasoner*, vol. 20, no. 3, pp. 197–208, 2026.
