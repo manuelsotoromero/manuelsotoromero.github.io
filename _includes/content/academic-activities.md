@@ -1,5 +1,9 @@
 ## Academic Activities
 
+**Ongoing**
+
+- Committee Member, *Software Engineering Curriculum Revision*. Academia de Informática, Plantel San Lorenzo Tezonco, UACM, since 2026.
+
 **2026**
 
 - Speaker, [3rd Symposium on Philosophy of Computing](https://sites.google.com/ciencias.unam.mx/philcomp/news-and-events/2026-symposium). *¿Pensamos con la inteligencia artificial o delegamos en ella nuestra capacidad de pensar?* UNAM, December 2026.
