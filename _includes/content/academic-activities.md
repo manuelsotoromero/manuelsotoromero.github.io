@@ -10,4 +10,10 @@
 
 - Speaker, [1st Virtual Forum on Artificial Intelligence in Higher Education](https://genesislatam40.enes.unam.mx/programa.html). *Usos y tensiones éticas de la inteligencia artificial en estudiantes de UACM y UNAM.* UNAM, August 2026.
 
+- Instructor, *Inteligencia Artificial: Fundamentos, Usos y Desafíos Éticos*. Facultad de Ciencias, UNAM, and Colegio de Ciencia y Tecnología, UACM, August 2026.
+
+- Instructor, *Conceptos Avanzados de Bases de Datos NoSQL*. Module 6 of *Manejo de Bases de Datos SQL y NoSQL en un Entorno de Nube*. Facultad de Ciencias and IIMAS, UNAM, July–August 2026.
+
 - Speaker, [18th Mexican Congress on Artificial Intelligence (COMIA)](https://comia.com.mx/2026/). *Situated Algorithmic Justice Assessment (SAJA): A Methodology for Community-Grounded Evaluation of Artificial Intelligence Systems.* Cuernavaca, Mexico, May 2026.
+
+- Instructor, *Inteligencia Artificial: Fundamentos, Usos y Desafíos Éticos*. Facultad de Ciencias, UNAM, January 2026.
