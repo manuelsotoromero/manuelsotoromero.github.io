@@ -2,7 +2,13 @@
 
 **Ongoing**
 
+- Course Content Developer, *Género, ética comunitaria y cultura de paz en las ciencias exactas*. Licenciatura en Matemáticas (SUAyED), Facultad de Ciencias, UNAM, since 2026.
+
+- Course Content Developer, *Programación*. Licenciatura en Matemáticas (SUAyED), Facultad de Ciencias, UNAM, since 2026.
+
 - Committee Member, *Software Engineering Curriculum Revision*. Academia de Informática, Plantel San Lorenzo Tezonco, UACM, since 2026.
+
+- Learning Environment Developer, *Género y Ética* (Moodle). Licenciatura en Biología, Facultad de Ciencias, UNAM, since 2026.
 
 **2026**
 
